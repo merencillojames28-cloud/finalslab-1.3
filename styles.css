@@ -1,0 +1,36 @@
+body {
+display: block;
+margin: 8px;
+
+}
+
+.laufey {
+float: left;
+margin-right: 15px;
+
+}
+
+img {
+height: 150px;   
+overflow: clip;
+}
+
+.junia {
+float: right;
+margin-left: 15px;
+}
+
+.right {
+text-align: right;
+}
+
+.righhss {
+    background-color: bisque;
+    overflow: auto;
+}
+
+.leftt {
+background-color: grey;
+overflow: auto;
+}
+
